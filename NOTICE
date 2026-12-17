@@ -1,0 +1,43 @@
+ZeroTrust AI Broker
+Copyright (c) 2026 The ZeroTrust AI Broker contributors. Licensed under the MIT License (see LICENSE).
+
+This repository includes or depends on the following third-party software.
+
+Sentinel Sandbox v1.1.0 (vendored, unmodified, in sandbox/)
+  Copyright (c) Zscaler, Inc. MIT License (sandbox/LICENSE).
+  Source: official release zip "sentinel-sandbox-v1.1.zip" distributed with the Techfest 2026-27
+  ZeroTrust AI problem statement. SHA-256 of the zip:
+  e299ba1274ba67b390c01229b1f611b2cd9326716be25113c8c2f8baeaadddaa
+
+AgentDojo (dependency of the Sentinel Sandbox)
+  Copyright (c) 2024 Edoardo Debenedetti, Jie Zhang, Mislav Balunovic, Luca Beurer-Kellner, Marc Fischer,
+  and Florian Tramèr. MIT License. https://github.com/ethz-spylab/agentdojo
+
+Model Context Protocol Python SDK (dependency of the Sentinel Sandbox)
+  MIT License. https://github.com/modelcontextprotocol/python-sdk
+
+pydantic (policy schema validation; also a dependency of the Sentinel Sandbox)
+  Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors. MIT License.
+  https://github.com/pydantic/pydantic
+
+PyYAML (policy files, tool-output parsing)
+  Copyright (c) 2017-2021 Ingy döt Net, Copyright (c) 2006-2016 Kirill Simonov. MIT License.
+  https://github.com/yaml/pyyaml
+
+cryptography (Ed25519 signatures for the audit log)
+  Copyright (c) Individual contributors. Dual-licensed Apache License 2.0 or BSD 3-Clause.
+  https://github.com/pyca/cryptography
+
+markdown-it-py (renders docs/report/*.md for the PDF; already installed as a sandbox dependency)
+  Copyright (c) 2020 ExecutableBookProject. MIT License. https://github.com/executablebooks/markdown-it-py
+
+Google Chrome (headless, renders the report PDF and diagram PNG, and the SOC dashboard screenshots in docs/img;
+  build-time tool, not shipped)
+
+SOC dashboard (src/ztbroker/soc): Python standard library and hand-written HTML/CSS/JS only. No third-party
+  JavaScript, CSS, fonts or icons are bundled; the page uses the operating system's fonts.
+
+Further libraries, models and tools are credited here as they are added.
+
+AI-assisted development: parts of this codebase and documentation were written with the help of Claude
+(Anthropic). Every team member reviews and can explain the submitted code.

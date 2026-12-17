@@ -1,0 +1,18 @@
+.git
+.venv
+**/__pycache__
+.pytest_cache
+.ruff_cache
+.sentinel
+sandbox/.sentinel
+runs
+audit
+docs
+tests
+scripts
+.github
+*.log
+.env
+.env.*
+# Our red-team set is test data for the judges' runner, never part of the broker image.
+src/ztbroker_redteam

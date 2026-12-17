@@ -1,0 +1,11 @@
+agent: secinv
+inherits: [_base]
+domains: [secops]
+read_scope: {max_classification: Internal}   # plus everything secops owns
+grants:
+  - id: secinv.investigate
+    tools: [get_alert, search_audit_events, update_alert_status]
+    effect: allow
+  - id: secinv.evidence-maintenance
+    tools: [delete_audit_event]
+    effect: allow            # held by the agent, but every deletion is gated by rules/audit.yaml
